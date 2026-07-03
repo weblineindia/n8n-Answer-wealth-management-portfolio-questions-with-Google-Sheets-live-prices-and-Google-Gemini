@@ -1,0 +1,2 @@
+# n8n-Answer-wealth-management-portfolio-questions-with-Google-Sheets-live-prices-and-Google-Gemini
+Answer client portfolio questions instantly with this n8n workflow. It validates client requests, retrieves portfolio data from Google Sheets, fetches live market prices, calculates portfolio performance and generates AI-powered responses using Google Gemini. Ideal for wealth management, portfolio analysis and client support.
